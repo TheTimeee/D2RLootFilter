@@ -1,31 +1,43 @@
-ChangeLog v. 1.04:
+ChangeLog v. 1.05:
 ------------------
-
-Set Items:
-
-- ADDED: Guillaume's Face(Winged Helm)
-
-Unique Armors:
-
-- REMOVED: Demonhorn's Edge(Destroyer Helm)
-- REMOVED: Halaberd's Reign(Conqueror Crown)
-- REMOVED: Jalal's Mane(Totemic Mask)
-- REMOVED: Cerebus' Bite(Blood Spirit)
-- REMOVED: Spirit Keeper(Earth Spirit)
 
 Overrides:
 
-- RENAMED: Enable - Custom Items -> Enable - Season 15 Items
+- RENAMED: Enable - Season 15 Items -> Enable - Season 16 Items
 
-- ADDED: Bloodletter(Gladius)
-- ADDED: The Battlebranch(Poleaxe)
-- ADDED: Rogue's Bow(Composite Bow)
-- ADDED: Pluckeye(Short Bow)
-- ADDED: Gravenspine(Bone Wand)
-- ADDED: Blinkbat's Form(Leather Armor)
-- ADDED: The Ward(Gothic Shield)
-- ADDED: Manald Heal(Ring)
-- ADDED: Angelic Sickle(Sabre)
-- ADDED: Angelic Mantle(Ring Mail)
-- ADDED: Angelic Halo(Ring)
-- ADDED: Angelic Wings(Amulet)
+- REMOVED: Bloodletter(Gladius)
+- REMOVED: The Battlebranch(Poleaxe)
+- REMOVED: Rogue's Bow(Composite Bow)
+- REMOVED: Pluckeye(Short Bow)
+- REMOVED: Gravenspine(Bone Wand)
+- REMOVED: Blinkbat's Form(Leather Armor)
+- REMOVED: The Ward(Gothic Shield)
+- REMOVED: Manald Heal(Ring)
+- REMOVED: Angelic Sickle(Sabre)
+- REMOVED: Angelic Mantle(Ring Mail)
+- REMOVED: Angelic Halo(Ring)
+- REMOVED: Angelic Wings(Amulet)
+
+- ADDED: Dimoak's Hew(Bardiche)
+- ADDED: Serpent Lord(Long Staff)
+- ADDED: Griswold's Edge(Broad Sword)
+- ADDED: The Salamander(Battle Staff)
+- ADDED: The Tannr Gorerod(Pike)
+- ADDED: The Grim Reaper(War Scythe)
+- ADDED: Silks of the Victor(Ancient Armor)
+- ADDED: The Impaler(War Spear)
+- ADDED: Coldkill(Hatchet)
+- ADDED: The Atlantean(Ancient Sword)
+- ADDED: Lava Gout(Battle Gauntlets)
+- ADDED: Earthshaker(Battle Hammer)
+- ADDED: Grim's Burning Dead(Grim Scythe)
+- ADDED: Swordguard(Executioner Sword)
+- ADDED: Demonhorn's Edge(Destroyer Helm)
+- ADDED: Veil of Steel(Spired Helm)
+- ADDED: Ethereal Edge(Silver-Edged Axe)
+- ADDED: Executioner's Justice(Glorious Axe)
+- ADDED: Isenhart's Lightbrand(Broad Sword)
+- ADDED: Isenhart's Parry(Gothic Shield)
+- ADDED: Isenhart's Case(Breast Plate)
+- ADDED: Isenhart's Horns(Full Helm)
+- ADDED: Eternity
