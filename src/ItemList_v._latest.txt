@@ -1,4 +1,4 @@
-List of enabled items v. 1.04:
+List of enabled items v. 1.05:
 ------------------------------
 
 Misc Items:
@@ -292,17 +292,28 @@ LLD Override:
 - Small Charms
 - Magic & Rare Jewels
 
-Season 15 Override:
+Season 16 Override:
 
-- Bloodletter(Gladius)
-- The Battlebranch(Poleaxe)
-- Rogue's Bow(Composite Bow)
-- Pluckeye(Short Bow)
-- Gravenspine(Bone Wand)
-- Blinkbat's Form(Leather Armor)
-- The Ward(Gothic Shield)
-- Manald Heal(Ring)
-- Angelic Sickle(Sabre)
-- Angelic Mantle(Ring Mail)
-- Angelic Halo(Ring)
-- Angelic Wings(Amulet)
+- Dimoak's Hew(Bardiche)
+- Serpent Lord(Long Staff)
+- Griswold's Edge(Broad Sword)
+- The Salamander(Battle Staff)
+- The Tannr Gorerod(Pike)
+- The Grim Reaper(War Scythe)
+- Silks of the Victor(Ancient Armor)
+- The Impaler(War Spear)
+- Coldkill(Hatchet)
+- The Atlantean(Ancient Sword)
+- Lava Gout(Battle Gauntlets)
+- Earthshaker(Battle Hammer)
+- Grim's Burning Dead(Grim Scythe)
+- Swordguard(Executioner Sword)
+- Demonhorn's Edge(Destroyer Helm)
+- Veil of Steel(Spired Helm)
+- Ethereal Edge(Silver-Edged Axe)
+- Executioner's Justice(Glorious Axe)
+- Isenhart's Lightbrand(Broad Sword)
+- Isenhart's Parry(Gothic Shield)
+- Isenhart's Case(Breast Plate)
+- Isenhart's Horns(Full Helm)
+- Eternity
