@@ -1,4 +1,4 @@
-List of enabled items v. 1.03:
+List of enabled items v. 1.04:
 ------------------------------
 
 Misc Items:
@@ -166,6 +166,7 @@ Set Items:
 - Aldur's Advance(Battle Boots)
 - Horazon's Hold(Demonhide Gloves)
 - Horazon's Legacy(Mirrored Boots)
+- Guillaume's Face(Winged Helm)
 
 Unique Armor:
 
@@ -207,12 +208,7 @@ Unique Armor:
 - Verdungo's Hearty Cord(Mithril Coil)
 - Arreat's Face(Slayer Guard)
 - Wolfhowl(Fury Visor)
-- Demonhorn's Edge(Destroyer Helm)
-- Halaberd's Reign(Conqueror Crown)
-- Jalal's Mane(Totemic Mask)
-- Cerebus' Bite(Blood Spirit)
 - Ravenlore(Sky Spirit)
-- Spirit Keeper(Earth Spirit)
 - Herald of Zakarum(Gilded Shield)
 - Homunculus(Hierophant Trophy)
 - Darkforce Spawn(Bloodlord Skull)
@@ -295,3 +291,18 @@ LLD Override:
 - Magic & Rare Rings
 - Small Charms
 - Magic & Rare Jewels
+
+Season 15 Override:
+
+- Bloodletter(Gladius)
+- The Battlebranch(Poleaxe)
+- Rogue's Bow(Composite Bow)
+- Pluckeye(Short Bow)
+- Gravenspine(Bone Wand)
+- Blinkbat's Form(Leather Armor)
+- The Ward(Gothic Shield)
+- Manald Heal(Ring)
+- Angelic Sickle(Sabre)
+- Angelic Mantle(Ring Mail)
+- Angelic Halo(Ring)
+- Angelic Wings(Amulet)
