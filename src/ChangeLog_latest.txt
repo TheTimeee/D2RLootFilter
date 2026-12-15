@@ -1,35 +1,57 @@
-Changelog v1.02:
-----------------
+ChangeLog v. 1.03:
+------------------
+
+Guide:
+
+- RENAMED: Changed layout and item names
 
 Overrides:
 
-- CREATED: Activate Normal Bases
+- Merged Consumables Category with Overrides Category
 
-Consumables:
+- ADDED: Enable - Custom Items(Editable)
+- RENAMED: Overrides-CHECKABLE -> Overrides
+- RENAMED: Activate Holy Grail -> Enable - Holy Grail
+- RENAMED: Activate Normal Bases -> Enable - Normal Bases
+- RENAMED: Activate LLD/MLD Items -> Enable - LLD/MLD Items
+- RENAMED: Rejuvenation Potions -> Enable - Rejuvenation Potions
+- RENAMED: Mana Potions -> Enable - LLD/MLD Items
+- RENAMED: Health Potions -> Enable - LLD/MLD Items
+- DELETED: Ammunition
+- CREATED: Enable - Bolts
+- CREATED: Enable - Arrows
+- DELETED: Town Portal and Identify Scrolls
+- CREATED: Enable - Scrolls of Town Portal
+- CREATED: Enable - Scrolls of Identify
 
-- CREATED: Merged Bolts and Arrows into Ammunition
+LLD Items:
 
-Activate Normal Bases:
+- RENAMED: LLD/MLD Items -> Enable - LLD Items
+- ADDED: Magic & Rare Circlets
+- ADDED: Magic & Rare Normal+Exceptional Helmets
+- ADDED: Magic & Rare Normal+Exceptional Light Armors
+- ADDED: Magic & Rare Normal+Exceptional Shields(2+os)
+- ADDED: All Rare Belts
+- ADDED: All Rare Gloves
+- ADDED: All Rare Boots
+- ADDED: Magic & Rare Throwing Spears, War Javelins, Harpoons, Nagas and Battle Hammers
+- ADDED: Magic & Rare Amulets
+- ADDED: Magic & Rare Rings
+- ADDED: Small Charms
+- ADDED: Magic & Rare Jewels
 
-- ADDED: Demonhead, Bone Visage, Spired Helm, Corona
-- ADDED: Diadem
-- ADDED: Breast Plate, Mage Plate, Dusk Shroud, Archon Plate, Sacred Armor
-- ADDED: Hyperion, Monarch, Troll Nest
-- ADDED: Barbarian Elite Helmets
-- ADDED: Druid Elite Pelts
-- ADDED: Paladin Elite Auric Shields
-- ADDED: Double Axe, Berserker Axe, Ettin Axe, Decapitator
-- ADDED: Kris, Cinquedas, Fanged Knife
-- ADDED: Flail, Thunder Maul
-- ADDED: Scythe, Colossus Voulge, Thresher, Cryptic Axe, Great Poleaxe, Giant Thresher
-- ADDED: War Scepter, Divine Scepter, Caduceus
-- ADDED: Mancatcher, War Pike
-- ADDED: War Staff, Rune Staff, Archon Staff
-- ADDED: Crystal Sword, Phase Blade, Colossus Sword, Colossus Blade
-- ADDED: Necromancer Wands(2os)
-- ADDED: Matriarchal Bow, Matriarchal Spear, Great Matron Bow, Matriarchal Pike
-- ADDED: Greater Talons, Runic Talons
+Filters:
 
-Additional:
+- RENAMED: Filters-DO NOT CHECK -> Filters
 
-- Please note that the LLD/MLD override is not implemented yet and serves as a placeholder.
+Set Items:
+
+- REMOVED: Horazon's Secrets(Occult Codex)
+- REMOVED: Horazon's Countenance(Demonhead)
+- REMOVED: Horazon's Dominion(Russet Armor)
+
+
+Unique Weapons:
+
+- REMOVED: Bloodpact Shard(Mithril Point)
+- ADDED: Arioc's Needle(Hyperion Spear)
