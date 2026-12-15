@@ -1,29 +1,53 @@
-List of enabled items v1.02:
-----------------------------
+List of enabled items v. 1.03:
+------------------------------
 
 Misc Items:
 
-- Tomes
-- Uber Materials
-- Terrorize Tokens
-- Essences
-- Tokens of Absolution
+- Tome of Town Portal
+- Tome of Identify
+- Key of Terror, Hate and Destruction
+- Diablo's Horn, Baal's Eye, Mephisto's Brain, Standard of Heroes
+- Western, Eastern, Southern, Deep and Northern Worldstone Shard
+- Twisted Essence of Suffering, Charged Essence of Hatred, Burning Essence of Terror, Festering Essence of Destruction
+- Token of Absolution
+- Rainbow Facet
+- Talic's Anguish, Korlic's Pain, Madawc's Ire, Bul-Kathos' Nightmare, Worusk's End
+- Defender's Fire, Defender's Bile, Protector's Frost, Protector's Stone, Guardian's Thunder, Guardian's Light
 
 Crafting Materials:
 
-- Jewels(incl. Rainbow Facets)
+- Jewels
 - Runes
 - Gems
 
-Charms:
+Magic Charms:
 
 - Small Charm
 - Grand Charm
-- Annihilus
-- Torches
-- Gheed's Fortune
-- Sunder Charms
 
+Unique Charms:
+
+- Annihilus
+- Hellfire Torch
+- Gheed's Fortune
+- Latent Black Cleft
+- Renewed Black Cleft
+- (Legacy) Black Cleft
+- Latent Bone Break
+- Renewed Bone Break
+- (Legacy) Bone Break
+- Latent Cold Rupture
+- Renewed Cold Rupture
+- (Legacy) Cold Rupture
+- Latent Crack of the Heavens
+- Renewed Crack of the Heavens
+- (Legacy) Crack of the Heavens
+- Latent Flame Rift
+- Renewed Flame Rift
+- (Legacy) Flame Rift
+- Latent Rotting Fissure
+- Renewed Rotting Fissure
+- (Legacy) Rotting Fissure
 
 Amulets:
 
@@ -141,10 +165,7 @@ Set Items:
 - Laying of Hands(Bramble Mitts)
 - Aldur's Advance(Battle Boots)
 - Horazon's Hold(Demonhide Gloves)
-- Horazon's Secrets(Occult Codex)
 - Horazon's Legacy(Mirrored Boots)
-- Horazon's Countenance(Demonhead)
-- Horazon's Dominion(Russet Armor)
 
 Unique Armor:
 
@@ -218,6 +239,7 @@ Unique Weapons:
 - Schaefer's Hammer(Legendary Mallet)
 - The Reaper's Toll(Thresher)
 - Tomb Reaver(Cryptic Axe)
+- Arioc's Needle(Hyperion Spear)
 - Ondal's Wisdom(Elder Staff)
 - Mang Song's Lesson(Archon Staff)
 - Blade of Ali Baba(Tulwar)
@@ -231,7 +253,6 @@ Unique Weapons:
 - The Oculus(Swirling Crystal)
 - Eschuta's Temper(Eldritch Orb)
 - Death's Fathom(Dimensional Shard)
-- Bloodpact Shard(Mithril Point)
 - Dreadfang(Legend Sword)
 
 Holy Grail Override:
@@ -260,6 +281,17 @@ Normal Bases Override:
 - Matriarchal Bow, Matriarchal Spear, Great Matron Bow, Matriarchal Pike
 - Greater Talons, Runic Talons
 
-LLD/MLD Override:
+LLD Override:
 
-- Placeholder
+- Magic & Rare Circlets
+- Magic & Rare Normal+Exceptional Helmets
+- Magic & Rare Normal+Exceptional Light Armors
+- Magic & Rare Normal+Exceptional Shields(2+os)
+- All Rare Belts
+- All Rare Gloves
+- All Rare Boots
+- Magic & Rare Throwing Spears, War Javelins, Harpoons, Nagas and Battle Hammers
+- Magic & Rare Amulets
+- Magic & Rare Rings
+- Small Charms
+- Magic & Rare Jewels
