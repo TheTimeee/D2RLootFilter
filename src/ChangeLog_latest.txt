@@ -1,57 +1,31 @@
-ChangeLog v. 1.03:
+ChangeLog v. 1.04:
 ------------------
-
-Guide:
-
-- RENAMED: Changed layout and item names
-
-Overrides:
-
-- Merged Consumables Category with Overrides Category
-
-- ADDED: Enable - Custom Items(Editable)
-- RENAMED: Overrides-CHECKABLE -> Overrides
-- RENAMED: Activate Holy Grail -> Enable - Holy Grail
-- RENAMED: Activate Normal Bases -> Enable - Normal Bases
-- RENAMED: Activate LLD/MLD Items -> Enable - LLD/MLD Items
-- RENAMED: Rejuvenation Potions -> Enable - Rejuvenation Potions
-- RENAMED: Mana Potions -> Enable - LLD/MLD Items
-- RENAMED: Health Potions -> Enable - LLD/MLD Items
-- DELETED: Ammunition
-- CREATED: Enable - Bolts
-- CREATED: Enable - Arrows
-- DELETED: Town Portal and Identify Scrolls
-- CREATED: Enable - Scrolls of Town Portal
-- CREATED: Enable - Scrolls of Identify
-
-LLD Items:
-
-- RENAMED: LLD/MLD Items -> Enable - LLD Items
-- ADDED: Magic & Rare Circlets
-- ADDED: Magic & Rare Normal+Exceptional Helmets
-- ADDED: Magic & Rare Normal+Exceptional Light Armors
-- ADDED: Magic & Rare Normal+Exceptional Shields(2+os)
-- ADDED: All Rare Belts
-- ADDED: All Rare Gloves
-- ADDED: All Rare Boots
-- ADDED: Magic & Rare Throwing Spears, War Javelins, Harpoons, Nagas and Battle Hammers
-- ADDED: Magic & Rare Amulets
-- ADDED: Magic & Rare Rings
-- ADDED: Small Charms
-- ADDED: Magic & Rare Jewels
-
-Filters:
-
-- RENAMED: Filters-DO NOT CHECK -> Filters
 
 Set Items:
 
-- REMOVED: Horazon's Secrets(Occult Codex)
-- REMOVED: Horazon's Countenance(Demonhead)
-- REMOVED: Horazon's Dominion(Russet Armor)
+- ADDED: Guillaume's Face(Winged Helm)
 
+Unique Armors:
 
-Unique Weapons:
+- REMOVED: Demonhorn's Edge(Destroyer Helm)
+- REMOVED: Halaberd's Reign(Conqueror Crown)
+- REMOVED: Jalal's Mane(Totemic Mask)
+- REMOVED: Cerebus' Bite(Blood Spirit)
+- REMOVED: Spirit Keeper(Earth Spirit)
 
-- REMOVED: Bloodpact Shard(Mithril Point)
-- ADDED: Arioc's Needle(Hyperion Spear)
+Overrides:
+
+- RENAMED: Enable - Custom Items -> Enable - Season 15 Items
+
+- ADDED: Bloodletter(Gladius)
+- ADDED: The Battlebranch(Poleaxe)
+- ADDED: Rogue's Bow(Composite Bow)
+- ADDED: Pluckeye(Short Bow)
+- ADDED: Gravenspine(Bone Wand)
+- ADDED: Blinkbat's Form(Leather Armor)
+- ADDED: The Ward(Gothic Shield)
+- ADDED: Manald Heal(Ring)
+- ADDED: Angelic Sickle(Sabre)
+- ADDED: Angelic Mantle(Ring Mail)
+- ADDED: Angelic Halo(Ring)
+- ADDED: Angelic Wings(Amulet)
