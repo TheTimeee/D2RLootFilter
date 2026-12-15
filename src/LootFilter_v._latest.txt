@@ -2,7 +2,7 @@
     "name": "High Value",
     "rules": [
         {
-            "name": "-Loot Filter by Timinator-v1.03-",
+            "name": "-Loot Filter by Timinator-v1.04-",
             "enabled": false,
             "ruleType": "show",
             "filterEtherealSocketed": false
@@ -26,10 +26,29 @@
             "filterEtherealSocketed": false
         },
         {
-            "name": "Enable - Custom Items(Editable)",
+            "name": "Enable - Season 15 Items",
             "enabled": false,
             "ruleType": "show",
-            "filterEtherealSocketed": false
+            "filterEtherealSocketed": false,
+            "equipmentRarity": [
+                "unique",
+                "set"
+            ],
+            "equipmentCategory": [
+                "rings",
+                "amule"
+            ],
+            "equipmentItemCode": [
+                "rng",
+                "9ss",
+                "sbw",
+                "gts",
+                "lea",
+                "sbr",
+                "pax",
+                "bwn",
+                "cbw"
+            ]
         },
         {
             "name": "Enable - Holy Grail",
@@ -37,8 +56,8 @@
             "ruleType": "show",
             "filterEtherealSocketed": false,
             "equipmentRarity": [
-                "set",
-                "unique"
+                "unique",
+                "set"
             ],
             "equipmentQuality": [
                 "normal",
@@ -47,8 +66,8 @@
             ],
             "equipmentCategory": [
                 "acce",
-                "weap",
-                "armo"
+                "armo",
+                "weap"
             ]
         },
         {
@@ -62,8 +81,8 @@
             "equipmentItemCode": [
                 "scy",
                 "drd",
-                "wsp",
                 "7br",
+                "wsp",
                 "7pa",
                 "gwn",
                 "pab",
@@ -82,14 +101,14 @@
                 "9yw",
                 "uar",
                 "urg",
-                "2ax",
                 "uit",
+                "2ax",
                 "fla",
                 "7tw",
                 "7ws",
                 "6ws",
-                "ush",
                 "7bw",
+                "ush",
                 "7bt",
                 "7wc",
                 "7s8",
@@ -124,8 +143,8 @@
                 "9ws",
                 "7cr",
                 "bab",
-                "7gm",
                 "7vo",
+                "7gm",
                 "paf",
                 "drc",
                 "crs",
@@ -151,14 +170,14 @@
                 "xtp",
                 "lrg",
                 "xrn",
-                "xhm",
                 "9ja",
+                "xhm",
                 "xui",
                 "msk",
-                "qui",
                 "bsh",
-                "xkp",
+                "qui",
                 "xit",
+                "xkp",
                 "9ts",
                 "lea",
                 "brs",
@@ -183,12 +202,12 @@
                 "xsk",
                 "crn",
                 "xpk",
-                "bhm",
                 "9wa",
+                "bhm",
                 "skp",
                 "gts",
-                "stu",
                 "xea",
+                "stu",
                 "xml"
             ]
         },
@@ -283,12 +302,11 @@
             ],
             "equipmentItemCode": [
                 "7b8",
-                "drd",
                 "utc",
                 "6lw",
                 "7fl",
-                "zlb",
                 "xh9",
+                "zlb",
                 "xhb",
                 "pa9",
                 "7pa",
@@ -297,24 +315,23 @@
                 "7bk",
                 "6sw",
                 "tgl",
+                "wa6",
                 "uap",
                 "ama",
-                "wa6",
                 "nea",
                 "ci2",
-                "7gw",
                 "xsh",
+                "7gw",
                 "9fc",
                 "7dg",
-                "bad",
                 "uui",
                 "uvc",
-                "uhg",
                 "7wh",
+                "uhg",
                 "ci3",
                 "nef",
-                "uvg",
                 "uar",
+                "uvg",
                 "xsk",
                 "obc",
                 "uit",
@@ -335,7 +352,6 @@
                 "8hx",
                 "uhm",
                 "7sr",
-                "dra",
                 "usk",
                 "8rx",
                 "bac",
@@ -346,20 +362,18 @@
                 "72a",
                 "nee",
                 "wac",
-                "7kr",
                 "wae",
+                "7kr",
                 "tbl",
                 "zvb",
                 "waf",
-                "6cs",
                 "xrs",
+                "6cs",
                 "uhb",
                 "mgl",
-                "bae",
                 "umc",
                 "ztb",
                 "xmb",
-                "drb",
                 "uh9",
                 "hgl",
                 "xea",
@@ -384,12 +398,13 @@
                 "zmb",
                 "utc",
                 "tow",
-                "ghm",
                 "uth",
+                "ghm",
                 "oba",
-                "ulg",
                 "hbt",
+                "ulg",
                 "xmg",
+                "xhm",
                 "xsk",
                 "ne9",
                 "hbl",
@@ -421,14 +436,14 @@
             ],
             "equipmentItemCode": [
                 "7bw",
-                "7wh",
                 "7b8",
+                "7wh",
                 "am5",
                 "9wh",
                 "9yw",
                 "9tw",
-                "btl",
                 "gwn",
+                "btl",
                 "bwn",
                 "7yw",
                 "7wn",
@@ -436,11 +451,11 @@
                 "amf",
                 "ama",
                 "whm",
-                "7tw",
                 "7gw",
+                "7tw",
                 "9bw",
-                "9b8",
-                "9gw"
+                "9gw",
+                "9b8"
             ]
         },
         {
@@ -454,23 +469,23 @@
             "equipmentCategory": [
                 "sorce",
                 "glove",
-                "barbh",
-                "druid",
-                "necro",
                 "warlo",
+                "necro",
+                "druid",
+                "barbh",
                 "circl",
                 "scept"
             ],
             "equipmentItemCode": [
                 "7bw",
-                "am5",
                 "ula",
+                "am5",
                 "9yw",
                 "9tw",
                 "gwn",
                 "pab",
-                "bwn",
                 "pad",
+                "bwn",
                 "pac",
                 "7yw",
                 "7wn",
@@ -480,13 +495,13 @@
                 "7tw",
                 "7gw",
                 "9bw",
-                "pae",
                 "urs",
-                "9gw",
+                "pae",
                 "paf",
-                "uui",
-                "utp",
+                "9gw",
                 "utu",
+                "utp",
+                "uui",
                 "uea"
             ]
         },
@@ -498,8 +513,8 @@
             "equipmentItemCode": [
                 "scy",
                 "ult",
-                "wsp",
                 "7br",
+                "wsp",
                 "7pa",
                 "gwn",
                 "pab",
@@ -520,8 +535,8 @@
                 "fla",
                 "7tw",
                 "7ws",
-                "utu",
                 "6ws",
+                "utu",
                 "uea",
                 "7bw",
                 "7bt",
@@ -562,8 +577,8 @@
                 "uul",
                 "9ws",
                 "bab",
-                "7vo",
                 "7gm",
+                "7vo",
                 "paf",
                 "crs",
                 "7h7"
@@ -589,12 +604,12 @@
                 "9tw",
                 "gwn",
                 "pab",
-                "uhm",
                 "amc",
+                "uhm",
                 "bwn",
-                "pac",
-                "kri",
                 "8ws",
+                "kri",
+                "pac",
                 "7yw",
                 "usk",
                 "bac",
@@ -614,8 +629,8 @@
                 "ci3",
                 "9yw",
                 "uar",
-                "bae",
                 "amd",
+                "bae",
                 "pad",
                 "urg",
                 "7wn",
@@ -625,10 +640,10 @@
                 "9kr",
                 "9ws",
                 "7tw",
-                "bab",
                 "7cr",
-                "paf",
+                "bab",
                 "7ws",
+                "paf",
                 "drc",
                 "6ws"
             ]
@@ -651,14 +666,14 @@
                 "pab",
                 "amc",
                 "bwn",
-                "8ws",
-                "kri",
                 "pac",
+                "kri",
+                "8ws",
                 "7yw",
                 "bac",
                 "amb",
-                "7gw",
                 "baf",
+                "7gw",
                 "9bw",
                 "wst",
                 "pae",
@@ -676,8 +691,8 @@
                 "9ws",
                 "7tw",
                 "bab",
-                "7ws",
                 "paf",
+                "7ws",
                 "drc",
                 "6ws"
             ]
@@ -689,8 +704,8 @@
             "filterEtherealSocketed": false,
             "equipmentRarity": [
                 "rare",
-                "magic",
-                "unique"
+                "unique",
+                "magic"
             ],
             "equipmentCategory": [
                 "rings"
@@ -703,9 +718,9 @@
             "filterEtherealSocketed": false,
             "equipmentRarity": [
                 "rare",
-                "magic",
+                "set",
                 "unique",
-                "set"
+                "magic"
             ],
             "equipmentCategory": [
                 "amule"
@@ -743,8 +758,8 @@
             "filterEtherealSocketed": false,
             "equipmentRarity": [
                 "rare",
-                "unique",
-                "magic"
+                "magic",
+                "unique"
             ],
             "equipmentCategory": [
                 "jewel"
@@ -777,16 +792,16 @@
             "equipmentRarity": [
                 "rare",
                 "lowQuality",
-                "magic",
-                "unique",
                 "set",
+                "unique",
+                "magic",
                 "hiQuality",
                 "normal"
             ],
             "equipmentCategory": [
                 "acce",
-                "weap",
-                "armo"
+                "armo",
+                "weap"
             ],
             "itemCategory": [
                 "misc"
