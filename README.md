@@ -46,12 +46,14 @@ This is a loot filter created by Timinator, designed to help players find high-v
 - Click **Confirm**
 
 ![Show Items](https://raw.githubusercontent.com/TheTimeee/D2RLootFilter/main/img/import_filter.png)
+<sub>Screenshot from Diablo II: Resurrected. © Blizzard Entertainment</sub>
 
 ### Setup
 
 We recommend configuring your gameplay settings (Show Items / Show Items (Unfiltered)) and keybindings as shown below to allow for quick item checks, should you wish to temporarily disable filtering for a few seconds.
 
 ![Show Items](https://raw.githubusercontent.com/TheTimeee/D2RLootFilter/main/img/show_items.png)
+<sub>Screenshot from Diablo II: Resurrected. © Blizzard Entertainment</sub>
 
 ### Known Issues
 
